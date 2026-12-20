@@ -17634,3 +17634,141 @@ scrape_date,gpu_model,category,price,currency,unit,provider,rental_type,gpu_coun
 2026-12-19,H200,Theta EdgeCloud · On-demand,3.69,USD,per GPU per hour,Theta EdgeCloud,on_demand,1,141,
 2026-12-19,H200,Vast.ai · Spot,0.85,USD,per GPU per hour,Vast.ai,spot,1,141,cz
 2026-12-19,H200,Verda · Spot,3.7,USD,per GPU per hour,Verda,spot,4,141,
+2026-12-20,A100,AceCloud · Spot,1.1271,USD,per GPU per hour,AceCloud,spot,1,80,us
+2026-12-20,A100,Akash Network · On-demand,1.07,USD,per GPU per hour,Akash Network,on_demand,1,80,us
+2026-12-20,A100,Cheapest,0.27,USD,per GPU per hour,Vast.ai,spot,1,80,us
+2026-12-20,A100,EmpirioLabs AI · On-demand,1.7,USD,per GPU per hour,EmpirioLabs AI,on_demand,1,80,us
+2026-12-20,A100,EverXCloud · On-demand,1.68,USD,per GPU per hour,EverXCloud,on_demand,1,80,us
+2026-12-20,A100,Fluence · On-demand,0.891,USD,per GPU per hour,Fluence,on_demand,1,80,us
+2026-12-20,A100,Geodd · On-demand,1.49,USD,per GPU per hour,Geodd,on_demand,1,80,us
+2026-12-20,A100,Hyperstack · Spot,1.33,USD,per GPU per hour,Hyperstack,spot,1,80,ca
+2026-12-20,A100,Lambda · On-demand,1.99,USD,per GPU per hour,Lambda,on_demand,1,80,us
+2026-12-20,A100,Lium · Spot,0.45,USD,per GPU per hour,Lium,spot,1,80,de
+2026-12-20,A100,Nosana · On-demand,0.8999,USD,per GPU per hour,Nosana,on_demand,1,80,
+2026-12-20,A100,Oblivus · On-demand,1.47,USD,per GPU per hour,Oblivus,on_demand,1,80,us
+2026-12-20,A100,Omega Gradient · On-demand,0.91,USD,per GPU per hour,Omega Gradient,on_demand,1,80,us
+2026-12-20,A100,On-demand (median),1.428,USD,per GPU per hour,,on_demand,,,
+2026-12-20,A100,On-demand (min),0.891,USD,per GPU per hour,Fluence,on_demand,1,80,us
+2026-12-20,A100,OpenRelay · On-demand,1.1,USD,per GPU per hour,OpenRelay,on_demand,1,80,
+2026-12-20,A100,Runcrate · On-demand,0.93,USD,per GPU per hour,Runcrate,on_demand,1,80,"ca,us"
+2026-12-20,A100,Runpod · On-demand,2.09,USD,per GPU per hour,Runpod,on_demand,1,80,"ca,us,ro"
+2026-12-20,A100,Sesterce Cloud · On-demand,1.485,USD,per GPU per hour,Sesterce Cloud,on_demand,8,80,us
+2026-12-20,A100,Spot (median),1.1271,USD,per GPU per hour,,spot,,,
+2026-12-20,A100,Spot (min),0.27,USD,per GPU per hour,Vast.ai,spot,1,80,us
+2026-12-20,A100,Theta EdgeCloud · On-demand,1.99,USD,per GPU per hour,Theta EdgeCloud,on_demand,1,80,
+2026-12-20,A100,Thunder Compute · On-demand,1.09,USD,per GPU per hour,Thunder Compute,on_demand,1,80,
+2026-12-20,A100,Vast.ai · Spot,0.27,USD,per GPU per hour,Vast.ai,spot,1,80,us
+2026-12-20,A100,Verda · Spot,1.292,USD,per GPU per hour,Verda,spot,1,80,
+2026-12-20,A100,io.net · On-demand,1.386,USD,per GPU per hour,io.net,on_demand,8,80,us
+2026-12-20,B200,Avian · Reserved,3.42,USD,per GPU per hour,Avian,reserved,8,180,us
+2026-12-20,B200,Cheapest,3.42,USD,per GPU per hour,Avian,reserved,8,180,us
+2026-12-20,B200,Daytona · Spot,4.3,USD,per GPU per hour,Daytona,spot,1,180,
+2026-12-20,B200,EmpirioLabs AI · On-demand,6.99,USD,per GPU per hour,EmpirioLabs AI,on_demand,1,180,
+2026-12-20,B200,EverXCloud · On-demand,7.92,USD,per GPU per hour,EverXCloud,on_demand,1,180,us
+2026-12-20,B200,Ferried · Reserved,5.5,USD,per GPU per hour,Ferried,reserved,8,180,in
+2026-12-20,B200,Fluence · On-demand,9.2268,USD,per GPU per hour,Fluence,on_demand,8,180,us
+2026-12-20,B200,Hyperstack · On-demand,7.0,USD,per GPU per hour,Hyperstack,on_demand,8,180,ca
+2026-12-20,B200,Impossible Cloud · Reserved,4.78,USD,per GPU per hour,Impossible Cloud,reserved,8,180,
+2026-12-20,B200,Lambda · On-demand,7.69,USD,per GPU per hour,Lambda,on_demand,8,180,
+2026-12-20,B200,Lium · On-demand,6.1,USD,per GPU per hour,Lium,on_demand,8,180,us
+2026-12-20,B200,Omega Gradient · On-demand,7.515,USD,per GPU per hour,Omega Gradient,on_demand,2,180,us
+2026-12-20,B200,On-demand (median),7.6025,USD,per GPU per hour,,on_demand,,,
+2026-12-20,B200,On-demand (min),4.9651,USD,per GPU per hour,Sesterce Cloud,on_demand,8,180,
+2026-12-20,B200,OpenRelay · On-demand,7.5,USD,per GPU per hour,OpenRelay,on_demand,1,180,
+2026-12-20,B200,Reserved (median),4.78,USD,per GPU per hour,,reserved,,,
+2026-12-20,B200,Reserved (min),3.42,USD,per GPU per hour,Avian,reserved,8,180,us
+2026-12-20,B200,Runcrate · On-demand,15.8,USD,per GPU per hour,Runcrate,on_demand,1,180,
+2026-12-20,B200,Runpod · On-demand,8.99,USD,per GPU per hour,Runpod,on_demand,1,180,"ro,us"
+2026-12-20,B200,Sesterce Cloud · On-demand,4.9651,USD,per GPU per hour,Sesterce Cloud,on_demand,8,180,
+2026-12-20,B200,Spot (median),4.38,USD,per GPU per hour,,spot,,,
+2026-12-20,B200,Spot (min),4.3,USD,per GPU per hour,Daytona,spot,1,180,
+2026-12-20,B200,Vast.ai · Spot,4.38,USD,per GPU per hour,Vast.ai,spot,1,180,us
+2026-12-20,B200,Verda · Spot,5.22,USD,per GPU per hour,Verda,spot,1,180,
+2026-12-20,B200,io.net · On-demand,11.5782,USD,per GPU per hour,io.net,on_demand,8,180,fi
+2026-12-20,B300,AM ThermaLink · On-demand,5.07,USD,per GPU per hour,AM ThermaLink,on_demand,1,288,us
+2026-12-20,B300,Avian · Reserved,4.65,USD,per GPU per hour,Avian,reserved,8,288,us
+2026-12-20,B300,Cheapest,4.23,USD,per GPU per hour,Ferried,reserved,64,288,mx
+2026-12-20,B300,Compute Cheap · Reserved,6.71,USD,per GPU per hour,Compute Cheap,reserved,1,288,
+2026-12-20,B300,Daytona · Spot,5.17,USD,per GPU per hour,Daytona,spot,1,288,
+2026-12-20,B300,EmpirioLabs AI · On-demand,15.0,USD,per GPU per hour,EmpirioLabs AI,on_demand,1,288,us
+2026-12-20,B300,EverXCloud · On-demand,7.7,USD,per GPU per hour,EverXCloud,on_demand,1,288,us
+2026-12-20,B300,Ferried · Reserved,4.23,USD,per GPU per hour,Ferried,reserved,64,288,mx
+2026-12-20,B300,Fluence · On-demand,10.4501,USD,per GPU per hour,Fluence,on_demand,8,288,is
+2026-12-20,B300,Hyperstack · On-demand,10.0,USD,per GPU per hour,Hyperstack,on_demand,8,288,ca
+2026-12-20,B300,Impossible Cloud · Reserved,4.89,USD,per GPU per hour,Impossible Cloud,reserved,8,288,
+2026-12-20,B300,Lambda · On-demand,9.5,USD,per GPU per hour,Lambda,on_demand,8,288,us
+2026-12-20,B300,Lium · Spot,4.63,USD,per GPU per hour,Lium,spot,8,288,in
+2026-12-20,B300,Omega Gradient · On-demand,9.9012,USD,per GPU per hour,Omega Gradient,on_demand,8,288,
+2026-12-20,B300,On-demand (median),9.9,USD,per GPU per hour,,on_demand,,,
+2026-12-20,B300,On-demand (min),5.07,USD,per GPU per hour,AM ThermaLink,on_demand,1,288,us
+2026-12-20,B300,OpenRelay · On-demand,9.49,USD,per GPU per hour,OpenRelay,on_demand,1,288,
+2026-12-20,B300,Reserved (median),4.77,USD,per GPU per hour,,reserved,,,
+2026-12-20,B300,Reserved (min),4.23,USD,per GPU per hour,Ferried,reserved,64,288,mx
+2026-12-20,B300,Runcrate · On-demand,12.87,USD,per GPU per hour,Runcrate,on_demand,1,288,"is,fi"
+2026-12-20,B300,Runpod · On-demand,9.29,USD,per GPU per hour,Runpod,on_demand,1,288,"us,is,nl"
+2026-12-20,B300,Scaleway · On-demand,8.028,USD,per GPU per hour,Scaleway,on_demand,8,288,fr
+2026-12-20,B300,Sesterce Cloud · On-demand,9.9,USD,per GPU per hour,Sesterce Cloud,on_demand,8,288,us
+2026-12-20,B300,Spot (median),5.24,USD,per GPU per hour,,spot,,,
+2026-12-20,B300,Spot (min),4.63,USD,per GPU per hour,Lium,spot,8,288,in
+2026-12-20,B300,Vast.ai · Spot,5.31,USD,per GPU per hour,Vast.ai,spot,2,288,us
+2026-12-20,B300,Verda · Spot,6.925,USD,per GPU per hour,Verda,spot,1,288,
+2026-12-20,B300,io.net · On-demand,15.348,USD,per GPU per hour,io.net,on_demand,8,288,fi
+2026-12-20,H100,AceCloud · Reserved,2.4045,USD,per GPU per hour,AceCloud,reserved,1,80,in
+2026-12-20,H100,Akash Network · On-demand,2.56,USD,per GPU per hour,Akash Network,on_demand,1,80,"nl,us"
+2026-12-20,H100,Cheapest,0.44,USD,per GPU per hour,Vast.ai,spot,2,80,cz
+2026-12-20,H100,Compute Cheap · Reserved,4.29,USD,per GPU per hour,Compute Cheap,reserved,1,80,
+2026-12-20,H100,Daytona · Spot,2.47,USD,per GPU per hour,Daytona,spot,1,80,
+2026-12-20,H100,EmpirioLabs AI · On-demand,3.8,USD,per GPU per hour,EmpirioLabs AI,on_demand,1,80,"us,ca,kz"
+2026-12-20,H100,EverXCloud · On-demand,3.41,USD,per GPU per hour,EverXCloud,on_demand,1,80,us
+2026-12-20,H100,Ferried · Reserved,2.8,USD,per GPU per hour,Ferried,reserved,8,80,is
+2026-12-20,H100,Fluence · On-demand,2.0909,USD,per GPU per hour,Fluence,on_demand,1,80,kz
+2026-12-20,H100,Geodd · On-demand,3.0,USD,per GPU per hour,Geodd,on_demand,1,80,
+2026-12-20,H100,Hyperstack · Spot,2.57,USD,per GPU per hour,Hyperstack,spot,1,80,ca
+2026-12-20,H100,Impossible Cloud · Reserved,1.99,USD,per GPU per hour,Impossible Cloud,reserved,8,80,
+2026-12-20,H100,Lambda · On-demand,3.79,USD,per GPU per hour,Lambda,on_demand,1,80,us
+2026-12-20,H100,Lium · Spot,1.69,USD,per GPU per hour,Lium,spot,6,80,pl
+2026-12-20,H100,Nosana · On-demand,1.5,USD,per GPU per hour,Nosana,on_demand,1,80,
+2026-12-20,H100,Oblivus · On-demand,3.5,USD,per GPU per hour,Oblivus,on_demand,1,80,us
+2026-12-20,H100,Omega Gradient · On-demand,1.9125,USD,per GPU per hour,Omega Gradient,on_demand,4,80,us
+2026-12-20,H100,On-demand (median),3.0683,USD,per GPU per hour,,on_demand,,,
+2026-12-20,H100,On-demand (min),1.5,USD,per GPU per hour,Nosana,on_demand,1,80,
+2026-12-20,H100,OpenRelay · On-demand,2.6,USD,per GPU per hour,OpenRelay,on_demand,1,80,
+2026-12-20,H100,Reserved (median),2.6022,USD,per GPU per hour,,reserved,,,
+2026-12-20,H100,Reserved (min),1.99,USD,per GPU per hour,Impossible Cloud,reserved,8,80,
+2026-12-20,H100,Runcrate · On-demand,3.87,USD,per GPU per hour,Runcrate,on_demand,1,80,"us,ca"
+2026-12-20,H100,Runpod · On-demand,2.89,USD,per GPU per hour,Runpod,on_demand,1,80,us
+2026-12-20,H100,Scaleway · On-demand,3.0683,USD,per GPU per hour,Scaleway,on_demand,1,80,"fr,pl"
+2026-12-20,H100,Sesterce Cloud · On-demand,4.609,USD,per GPU per hour,Sesterce Cloud,on_demand,2,80,us
+2026-12-20,H100,Spot (median),2.47,USD,per GPU per hour,,spot,,,
+2026-12-20,H100,Spot (min),0.44,USD,per GPU per hour,Vast.ai,spot,2,80,cz
+2026-12-20,H100,Theta EdgeCloud · On-demand,2.29,USD,per GPU per hour,Theta EdgeCloud,on_demand,1,80,
+2026-12-20,H100,Thunder Compute · On-demand,3.2,USD,per GPU per hour,Thunder Compute,on_demand,1,80,
+2026-12-20,H100,Vast.ai · Spot,0.44,USD,per GPU per hour,Vast.ai,spot,2,80,cz
+2026-12-20,H100,Verda · Spot,2.8095,USD,per GPU per hour,Verda,spot,2,80,
+2026-12-20,H100,io.net · On-demand,3.5044,USD,per GPU per hour,io.net,on_demand,1,80,fr
+2026-12-20,H200,AceCloud · Reserved,2.9759,USD,per GPU per hour,AceCloud,reserved,1,141,in
+2026-12-20,H200,Cheapest,1.27,USD,per GPU per hour,Vast.ai,spot,1,141,cz
+2026-12-20,H200,Compute Cheap · Reserved,5.19,USD,per GPU per hour,Compute Cheap,reserved,1,141,
+2026-12-20,H200,Daytona · Spot,2.87,USD,per GPU per hour,Daytona,spot,1,141,
+2026-12-20,H200,EmpirioLabs AI · On-demand,8.9,USD,per GPU per hour,EmpirioLabs AI,on_demand,1,141,us
+2026-12-20,H200,EverXCloud · On-demand,5.64,USD,per GPU per hour,EverXCloud,on_demand,1,141,us
+2026-12-20,H200,Fluence · On-demand,3.7304,USD,per GPU per hour,Fluence,on_demand,1,141,es
+2026-12-20,H200,Geodd · On-demand,3.625,USD,per GPU per hour,Geodd,on_demand,8,141,
+2026-12-20,H200,Hyperstack · On-demand,5.0,USD,per GPU per hour,Hyperstack,on_demand,8,141,ca
+2026-12-20,H200,Impossible Cloud · Reserved,3.05,USD,per GPU per hour,Impossible Cloud,reserved,2,141,
+2026-12-20,H200,Lium · Spot,2.5,USD,per GPU per hour,Lium,spot,8,141,us
+2026-12-20,H200,Oblivus · On-demand,3.99,USD,per GPU per hour,Oblivus,on_demand,1,141,us
+2026-12-20,H200,Omega Gradient · On-demand,3.255,USD,per GPU per hour,Omega Gradient,on_demand,2,141,us
+2026-12-20,H200,On-demand (median),4.195,USD,per GPU per hour,,on_demand,,,
+2026-12-20,H200,On-demand (min),3.255,USD,per GPU per hour,Omega Gradient,on_demand,2,141,us
+2026-12-20,H200,Reserved (median),3.05,USD,per GPU per hour,,reserved,,,
+2026-12-20,H200,Reserved (min),2.9759,USD,per GPU per hour,AceCloud,reserved,1,141,in
+2026-12-20,H200,Runcrate · On-demand,6.23,USD,per GPU per hour,Runcrate,on_demand,1,141,jp
+2026-12-20,H200,Runpod · On-demand,5.29,USD,per GPU per hour,Runpod,on_demand,1,141,"jp,ca,is,us"
+2026-12-20,H200,Sesterce Cloud · On-demand,4.4,USD,per GPU per hour,Sesterce Cloud,on_demand,8,141,us
+2026-12-20,H200,Spot (median),2.685,USD,per GPU per hour,,spot,,,
+2026-12-20,H200,Spot (min),1.27,USD,per GPU per hour,Vast.ai,spot,1,141,cz
+2026-12-20,H200,Theta EdgeCloud · On-demand,3.69,USD,per GPU per hour,Theta EdgeCloud,on_demand,1,141,
+2026-12-20,H200,Vast.ai · Spot,1.27,USD,per GPU per hour,Vast.ai,spot,1,141,cz
+2026-12-20,H200,Verda · Spot,3.7,USD,per GPU per hour,Verda,spot,4,141,
+2026-12-20,H200,io.net · On-demand,3.971,USD,per GPU per hour,io.net,on_demand,1,141,us
